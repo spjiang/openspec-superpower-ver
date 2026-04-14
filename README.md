@@ -1,0 +1,1 @@
+# openspec-superpower-ver
